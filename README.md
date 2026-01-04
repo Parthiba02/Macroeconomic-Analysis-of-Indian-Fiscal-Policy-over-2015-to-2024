@@ -1,0 +1,2 @@
+# Macroeconomic-Analysis-of-Indian-Fiscal-Policy-over-2015-to-2024
+The macroeconomic adjustment mechanism in the Indian economy between 2015 and 2024 is  examined in this paper. "Does the Indian economy, when faced with an aggregate demand  shock, primarily respond with a Keynesian 'quantity adjustment' or a Classical 'price  adjustment'?" is the main question it aims to address in macroeconomic theory.
